@@ -4,7 +4,7 @@ A reproducible, static-HTTP Python audit of 50 public US healthcare clinic and m
 
 **Author:** Bhagyashree Surolia (Surolia Marketing — https://suroliamarketing.com/)  
 **Dataset Timestamp (v2):** `2026-12-24 10:03:50 UTC` (`2026-12-24 15:33:50 IST`)  
-**Companion article (planned):** https://suroliamarketing.com/insights/healthcare-homepage-markup-ai-crawler-audit-2026/  
+**Companion article:** https://suroliamarketing.com/insights/healthcare-homepage-markup-ai-crawler-audit-2026/  
 **Scope:** Descriptive technical markup snapshot only. Does **not** measure search rankings, AI citations, retrieval rates, or site-wide E-E-A-T.
 
 ---
