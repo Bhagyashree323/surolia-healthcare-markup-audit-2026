@@ -13,6 +13,8 @@ A reproducible, static-HTTP Python audit of 50 public US healthcare clinic and m
 
 [Research note 01: Does an llms.txt file tell us much about homepage markup?](observatory-research-note-01.md) — published 29 December 2026. Secondary analysis of the v2 dataset with explicit joint endpoint denominators and reproduction code.
 
+[Research note 02: Why missing data changes a healthcare AI readiness audit](observatory-research-note-02.md) — published 29 December 2026. Endpoint coverage and missing data sensitivity analysis.
+
 ## Reproducible Findings Summary (v2)
 
 ### Endpoint Fetch & Truncation Transparency (`MAX_BYTES = 2,000,000`)
