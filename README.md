@@ -17,6 +17,8 @@ A reproducible, static-HTTP Python audit of 50 public US healthcare clinic and m
 
 [Field guide 01: Separate search, training and user fetch permissions](observatory-field-guide-01.md) — official provider documentation review and a reproducible citation measurement protocol (not an empirical result).
 
+[Original study 02: Healthcare appointment web retrieval concentration](appointment-web-retrieval-concentration-2026-12-29.md) — 29 December 2026. Ten independent web retrieval queries, 50 returned links; not AI citation or Google ranking data.
+
 ## Reproducible Findings Summary (v2)
 
 ### Endpoint Fetch & Truncation Transparency (`MAX_BYTES = 2,000,000`)
