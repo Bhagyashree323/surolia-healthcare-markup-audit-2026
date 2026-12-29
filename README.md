@@ -19,6 +19,12 @@ A reproducible, static-HTTP Python audit of 50 public US healthcare clinic and m
 
 [Original study 02: Healthcare appointment web retrieval concentration](appointment-web-retrieval-concentration-2026-12-29.md) — 29 December 2026. Ten independent web retrieval queries, 50 returned links; not AI citation or Google ranking data.
 
+## Free tools and methodology
+
+[Healthcare AI Visibility Framework](surolia-healthcare-ai-visibility-framework.md) · [Readiness Scorecard (standalone HTML)](healthcare-ai-readiness-scorecard.html) · [Blank AI Citation Tracker CSV](ai-citation-tracker-template.csv)
+
+The scorecard is a locally run checklist, not a predictive visibility score.
+
 ## Reproducible Findings Summary (v2)
 
 ### Endpoint Fetch & Truncation Transparency (`MAX_BYTES = 2,000,000`)
