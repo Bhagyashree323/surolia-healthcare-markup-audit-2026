@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this collection, please cite the repository and identify the specific study, dated dataset, or code revision used."
+title: "Healthcare AI Search Observatory"
+type: dataset
+authors:
+  - family-names: Surolia
+    given-names: Bhagyashree
+    affiliation: Surolia Marketing
+abstract: "Open descriptive research on healthcare website technical markup, crawler permissions and web retrieval. Includes public datasets, reproducible analysis code, field guides and limitations. It does not establish search rankings, AI answer citations or patient acquisition outcomes."
+date-released: 2026-12-29
+repository-code: "https://github.com/Bhagyashree323/surolia-healthcare-markup-audit-2026"
+url: "https://github.com/Bhagyashree323/surolia-healthcare-markup-audit-2026"
+license: MIT
+keywords:
+  - healthcare search
+  - AI search visibility
+  - technical SEO
+  - web retrieval
+  - open data
