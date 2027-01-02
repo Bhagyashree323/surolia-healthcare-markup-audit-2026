@@ -26,6 +26,8 @@ The collection separates technical accessibility, web retrieval, actual answer c
 | [Why missing data changes a healthcare AI readiness audit](observatory-research-note-02.md) · 29 Dec 2026 | Specialty coverage and missing-data sensitivity analysis. |
 | [Healthcare appointment search: a ten-market retrieval concentration snapshot](appointment-web-retrieval-concentration-2026-12-29.md) · 29 Dec 2026 | Ten independent web retrieval queries and 50 returned links. [Data](appointment-web-retrieval-2026-12-29.csv) · [Analysis code](analyze_appointment_retrieval.py). Not AI citations or search rankings. |
 
+| [Healthcare referral context: a matched-policy case series](research/referral-context-2027/README.md) · 2 Jan 2027 | Seven official pages, three purposively selected general/specialty pairs, one supplementary example. [Source CSV](research/referral-context-2027/referral-context.csv) · [Reproduction script](research/referral-context-2027/build.py) · [Denominator test](research/referral-context-2027/test.py). No model or ranking test. |
+
 ## Practical resources
 
 - [Field guide: search discovery, model training and direct user fetch permissions](observatory-field-guide-01.md) — review of official provider documentation and a reproducible measurement protocol; not an empirical study.
